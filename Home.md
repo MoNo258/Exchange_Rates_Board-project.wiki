@@ -9,6 +9,8 @@ Welcome to the Exchange_Rates_Board-project wiki!
 * https://demos.creative-tim.com/black-dashboard-react/?ref=appseed#/admin/dashboard (demo)
 
 
+***
+
 * https://demos.creative-tim.com/light-bootstrap-dashboard-react/?ref=appseed#/admin/dashboard (demo)
 
 
