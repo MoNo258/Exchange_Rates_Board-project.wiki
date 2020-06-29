@@ -22,5 +22,10 @@ Welcome to the Exchange_Rates_Board-project wiki!
 * Currencylayer:
 * * https://currencylayer.com/documentation
 
+#### Some documentation about canvas and chart.js:
+* * https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D
+* * https://www.chartjs.org/docs/latest/charts/line.html
+* * https://www.chartjs.org/docs/latest/charts/line.html#line-styling
+
 
 
